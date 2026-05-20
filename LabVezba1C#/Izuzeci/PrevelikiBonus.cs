@@ -1,4 +1,4 @@
-﻿namespace LabVezba1C_.Exception
+﻿namespace LabVezba1C_.Izuzeci
 {
     public class PrevelikiBonus : Exception
     {

@@ -1,4 +1,6 @@
-﻿namespace LabVezba1C_
+﻿using LabVezba1C_.Izuzeci;
+
+namespace LabVezba1C_
 {
     public class Kompanija
     {

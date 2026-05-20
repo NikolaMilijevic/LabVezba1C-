@@ -1,5 +1,5 @@
 ﻿using LabVezba1C_;
-using LabVezba1C_.Exception;
+using LabVezba1C_.Izuzeci;
 
 class Program
 {
